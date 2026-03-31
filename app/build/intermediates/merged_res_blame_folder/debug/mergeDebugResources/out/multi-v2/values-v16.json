@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.quickpick.app-mergeDebugResources-66:/values-v16/values-v16.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\rkkau\\.gradle\\caches\\8.9\\transforms\\b7c1dd77563310b89c9ef739be6cebb6\\transformed\\appcompat-1.7.0\\res\\values-v16\\values-v16.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "5",
+                        "endColumns": "12",
+                        "endOffsets": "223"
+                    }
+                }
+            ]
+        }
+    ]
+}

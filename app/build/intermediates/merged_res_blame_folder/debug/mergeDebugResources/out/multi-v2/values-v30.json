@@ -1,0 +1,38 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.quickpick.app-mergeDebugResources-66:/values-v30/values-v30.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\rkkau\\.gradle\\caches\\8.9\\transforms\\f72dfeee333477f6d5e321657cfeb1c3\\transformed\\material3-release\\res\\values-v30\\values-v30.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "72",
+                        "endOffsets": "123"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\rkkau\\Desktop\\github\\quickpick-android\\app\\src\\main\\res\\values-v30\\themes.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "9",
+                        "endColumns": "12",
+                        "endOffsets": "584"
+                    },
+                    "to": {
+                        "startLines": "3",
+                        "startColumns": "4",
+                        "startOffsets": "128",
+                        "endLines": "10",
+                        "endColumns": "12",
+                        "endOffsets": "657"
+                    }
+                }
+            ]
+        }
+    ]
+}
